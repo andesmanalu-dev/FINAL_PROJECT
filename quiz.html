@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Game Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container"><!-- Container utama untuk quiz -->
+        <h1>🎯 Quiz Game</h1><!--Judul Quiz-->
+
+        <div id="start-screen"><!-- Layar awal sebelum memulai quiz -->
+            <p>Selamat Bermain!<br>Klik Tombol <br>👇</p>
+            <button id="start-btn">Mulai Quiz</button>
+        </div>
+
+        <div id="quiz-box" class="hidden">
+            <div class="top-bar">
+                <span id="question-number"></span>
+                <span id="timer">⏱️ 10</span>
+            </div>
+
+            <img id="question-image" alt="Question Image" style="max-width: 200px; display: block; margin: 0 auto 10px;">
+
+            <h2 id="question"></h2>
+
+            <div id="answers"></div>
+
+            <button id="next-btn" class="hidden">Next</button>
+        </div>
+
+        <div id="result-box" class="hidden">
+            <h2>Hasil Kamu</h2>
+            <p id="score"></p>
+            <button onclick="restartQuiz()">Main Lagi</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
